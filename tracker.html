@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tracker</title>
+  <link rel="stylesheet" href="./style1.css">
+</head>
+<body>
+    <div class="header">  
+        <div class="nav">
+          <ul class="navlist">
+              <li class="ee"><a href="index.html">Home</a></li>
+              <li class="ee"><a href="#">Services</a>
+                 <ul class="droplist">
+                  <li><a href="#">Fitness</a></li>
+                  <li><a href="#">Crossfit</a></li>
+                  <li><a href="#">Ball</a></li>
+                 </ul>
+              </li>
+              <li class="ee"><a href="blog.html">Blog</a></li>
+              <li class="ee"><a href="tracker.html">Tracker</a></li>
+          </ul>
+        </div>
+        <div class="SR">
+      <img src="images/SR.jpg" alt="SR">
+       </div>
+
+       <button id="addButton"> ➕</button>
+    </div>
+    <div class="title">
+      <h2>Sports Recorder</h2>
+      <p></p>
+    </div>
+    
+    <div id="modal" class="modal-overlay hidden">
+      <div class="modal-content">
+       <button id="closeButton">❌</button>
+       <form id="recordForm">
+         <label>Date<br><input type="date" name="date" required/></label><br>
+         <label>Weight (kg)<br><input type="number" name="weight" required/></label><br>
+         <label>Activities<br><textarea name="activities" required></textarea></label><br>
+         <label>Notes<br><textarea name="notes" required></textarea></label><br>
+         <button type="submit">Submit</button>
+       </form>
+      </div>
+    </div>
+    
+    <div id="recordsContainer"></div>
+    <script src="scripts1.js"></script>
+</body>    
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ZenMotion</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="header">  
+      <div class="nav">
+        <ul class="navlist">
+            <li class="ee"><a href="#">Home</a></li>
+            <li class="ee"><a href="#">Services</a>
+               <ul class="droplist">
+                <li><a href="#">Fitness</a></li>
+                <li><a href="#">Crossfit</a></li>
+                <li><a href="#">Ball</a></li>
+               </ul>
+            </li>
+            <li class="ee"><a href="blog.html">Blog</a></li>
+            <li class="ee"><a href="tracker.html">Tracker</a></li>
+        </ul>
+      </div>
+       <div class="logo">
+      <img src="images/logo.png" alt="logo">
+       </div>
+    </div>
+    <section class="section">
+        <div class="container">
+            <div class="image">
+                <img src="images/fitness-and-health-5711489.jpg" alt="about ZenMotion">
+            </div>
+            <div class="content">
+                <h2>About<br>ZenMotion?</h2>
+                 <p class="text">ZenMotion is a mindful fitness community that promotes balance between body and mind.
+                    We offer daily workout tracking, guided meditation, and wellness challenges designed 
+                    to build sustainable habits. Whether you're starting your fitness journey or seeking 
+                    inner calm, ZenMotion helps you move with purpose, stay consistent, and grow in a supportive environment.
+                 </p>
+                 <a href="#" class="button">Learn More</a>
+            </div>    
+        </div>
+    </section>
+
+    <section class="service-section">
+        <div class="service-header">
+            <h3>Services</h3>
+            <p>Elevate your fitness with our dynamic programs—build agility with Ball Training, strength with CrossFit, and total wellness through personalized Fitness coaching.</p>
+        </div>
+        <div class="service-grid">
+            <div class="service-card">
+                <img src="images/Ball.jpg" alt="ball">
+                <h4>Ball Training</h4>
+                <p>Enhance coordination, agility, and strength through dynamic ball-based exercises for full-body functional fitness.</p>
+                <a href="#" class="button">Learn More</a>
+            </div>
+            <div class="service-card">
+                <img src="images/Crossfit.jpg" alt="crossfit">
+                <h4>Crossfit Training</h4>
+                <p>High-intensity workouts combining weightlifting, cardio, and bodyweight training to build strength and endurance.</p>
+                <a href="#" class="button">Learn More</a>
+            </div>
+            <div class="service-card">
+                <img src="images/Fitness.jpg" alt="fitness">
+                <h4>Fitness Training</h4>
+                <p>Full-body workouts designed to improve strength, stamina, and overall health with personalized exercise plans.</p>
+                <a href="#" class="button">Learn More</a>
+            </div>
+        </div>
+    </section>
+    
+    <section class="BMIsection">
+        <div class="BMIheader">
+            <h5>BMI Calculater</h5>
+        </div>
+         <div class="BMIcontainer">
+           <form id="BMIform">
+            <label for="exercise">Your Exercise Habit</label>
+            <select id="exercise">
+                <option value="">Select</option>
+                <option value="none">None</option>
+                <option value="light">Light (1-2times/week)</option>
+                <option value="moderate">Moderate (3-4times/week)</option>
+                <option value="intense">Intense (5+ times/week)</option>
+              </select>
+
+            <div class="row">
+                <div>
+                    <label for="age">Age</label>
+                    <input type="text" id="age"/>
+                </div>
+                <div>
+                    <label for="gender">Gender</label>
+                    <select id="gender">
+                        <option value="">Select</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                      </select>
+                </div>
+            </div>
+
+            <div class="row">
+                <div>
+                    <label for="height">Height</label>
+                    <input type="text" id="height"/>
+                </div>
+                <div>
+                    <label for="weight">Weight</label>
+                    <input type="text" id="weight"/>
+                </div>
+            </div>
+
+            <label for="bmi">BMI</label>
+            <input type="text" id="bmi" readonly/>
+
+            <button type="button" onclick="calculateBMI()">Calculate</button>
+           </form>
+           
+           <div class="BMIcircle">
+            <table>
+                <tr><td>&lt;18.5</td><td>Underweight</td></tr>
+                <tr><td>18.5-24.9</td><td>Normalweight</td></tr>
+                <tr><td>25.0-29.9</td><td>Overweight</td></tr>
+                <tr><td>&gt;30</td><td>Obesity</td></tr>
+            </table>
+           </div>
+       </div>
+    
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
